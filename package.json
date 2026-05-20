@@ -1,0 +1,19 @@
+{
+  "name": "urbyn",
+  "version": "1.0.0",
+  "description": "Explore What Maps Ignore - Next-generation hidden location exploration platform",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace=frontend\" \"npm run dev --workspace=backend\"",
+    "build": "npm run build --workspace=frontend && npm run build --workspace=backend",
+    "start": "npm run start --workspace=backend",
+    "test": "npm run test --workspace=frontend && npm run test --workspace=backend"
+  },
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
